@@ -1,0 +1,42 @@
+﻿step,key,title,field,old_value,new_value,source,reason
+A Drop duplicate row,149,Col John Hoff (The Penguin Fountain),drop_row,,yes,"NCPC scrape: ids 48 and 149 have the same title and location, coordinates <1 m apart",The same memorial appears twice in NCPC; keep id 48
+B Verify dedication date,114,Three Servicemen of the Vietnam Veterans Memorial,verified_dedication,1984,1984,NPS,Added the full date (year matches NCPC)
+B Verify dedication date,119,Vietnam Veterans Memorial,verified_dedication,1984,1982,"NPS: ""Authorized by Congress in 1980 and dedicated in 1982"" (https://www.nps.gov/places/000/vietnam-veterans-memorial.htm)",NCPC says 1984; checked by hand
+B Verify dedication date,137,American Armored Force,verified_dedication,1991,1991-11-11,CRS R43743,Added the full date (year matches NCPC)
+B Verify dedication date,61,Francis Scott Key,verified_dedication,1993,1993-09-14,CRS R43743,Added the full date (year matches NCPC)
+B Verify dedication date,126,Women Who Served in Vietnam,verified_dedication,1993,1993-11-11,CRS R43743,Added the full date (year matches NCPC)
+B Verify dedication date,63,Korean War Veterans Memorial,verified_dedication,1995,1995-07-27,CRS R43743,Added the full date (year matches NCPC)
+B Verify dedication date,213,Women In Military Service for America Memorial,verified_dedication,1997,1997-10-18,CRS R43743,Added the full date (year matches NCPC)
+B Verify dedication date,2,"African American Civil War Memorial (""The Spirit of Freedom"")",verified_dedication,1998,1998-07-18,CRS R43743,Added the full date (year matches NCPC)
+B Verify dedication date,35,Mahatma Gandhi,verified_dedication,2000,2000-09-16,CRS R43743,Added the full date (year matches NCPC)
+B Verify dedication date,52,Japanese American Patriotism in World War II,verified_dedication,2000,2000-11-09,CRS R43743,Added the full date (year matches NCPC)
+B Verify dedication date,76,George Mason,verified_dedication,2002,2002-04-09,"NPS (CRS lists 2000, likely an error)",Differs from other sources; checked by hand
+B Verify dedication date,49,I Have a Dream Speech Marker/Plaque,verified_dedication,2003,2003-08-22,CRS R43743,Added the full date (year matches NCPC)
+B Verify dedication date,50,In Memory Plaque,verified_dedication,2004,2004-11-10,CRS R43743,Added the full date (year matches NCPC)
+B Verify dedication date,127,World War II Memorial,verified_dedication,2004,2004-05-29,CRS R43743,Added the full date (year matches NCPC)
+B Verify dedication date,75,Tomáš Masaryk,verified_dedication,2005,2002-09-19,CRS R43743 (NCPC lists 2005),Differs from other sources; checked by hand
+B Verify dedication date,219,Air Force Memorial,verified_dedication,2006,2006-10-14,CRS R43743,Added the full date (year matches NCPC)
+B Verify dedication date,118,Victims of Communism,verified_dedication,2007,2007-06-12,CRS R43743,Added the full date (year matches NCPC)
+B Verify dedication date,62,"Dr. Martin Luther King, Jr. Memorial",verified_dedication,2011,2011-10-16,CRS R43743,Added the full date (year matches NCPC)
+B Verify dedication date,238,Senator Robert J. Dole Plaque (WWII Memorial),verified_dedication,2011,2011-04-12,CRS R43743,Added the full date (year matches NCPC)
+B Verify dedication date,4,American Veterans Disabled for Life,verified_dedication,2014,2014-10-05,CRS R43743,Added the full date (year matches NCPC)
+B Verify dedication date,116,Memorial to Victims of Ukrainian Famine-Genocide,verified_dedication,2015,2015-11-08,CRS R43743,Added the full date (year matches NCPC)
+B Verify dedication date,24,Dwight D. Eisenhower Memorial,verified_dedication,2020,2020-09-18,CRS R43743,Added the full date (year matches NCPC)
+B Verify dedication date,World War I Memorial,World War I Memorial,verified_dedication,2021,2021-04-16,CRS R43743,Added the full date (year matches NCPC)
+B Verify dedication date,Korean War Veterans Memorial Wall of Remembrance,Korean War Veterans Memorial Wall of Remembrance,verified_dedication,2022,2022-07-27,CRS R43743,Added the full date (year matches NCPC)
+B Verify dedication date,World War II D-Day Prayer,World War II D-Day Prayer,verified_dedication,2023,2023-06-06,CRS R43743,Added the full date (year matches NCPC)
+B Verify dedication date,Desert Shield and Desert Storm Memorial,Desert Shield and Desert Storm Memorial,verified_dedication,2026,2026-10-24,CRS R43743,Added the full date (year matches NCPC)
+B Verify dedication date,37,German-American Friendship Garden,verified_dedication,,1988-11-15,NPS (dedicated by Reagan and Kohl; rededicated 2022),NCPC blank or differs from other official sources
+B Verify dedication date,185,Professor Joseph Henry,verified_dedication,,1883-04-19,Smithsonian Institution Archives,NCPC blank or differs from other official sources
+B Verify dedication date,196,Spencer Baird,verified_dedication,,1978-05-04,Smithsonian Institution Archives (unveiled; sculptor Leonard Baskin),NCPC blank or differs from other official sources
+B Verify dedication date,197,St. Dunstan,verified_dedication,,1980,Smithsonian Institution Archives (donated by Westminster Abbey),NCPC blank or differs from other official sources
+B Verify dedication date,198,The Arts of Peace,verified_dedication,,1951-09-26,mallhistory.org (dedicated with Arts of War),NCPC blank or differs from other official sources
+B Verify dedication date,199,The Arts of War,verified_dedication,,1951-09-26,mallhistory.org (dedicated with Arts of Peace),NCPC blank or differs from other official sources
+B Verify dedication date,237,Japanese Pagoda,verified_dedication,,1958-04-18,"NPS (gift 1957, dedicated 1958)",NCPC blank or differs from other official sources
+B Verify dedication date,Jefferson Pier Stone,Jefferson Pier Stone,verified_dedication,,1889,NPS (marker reset 1889; original pier 1804),NCPC blank or differs from other official sources
+C Duplicate flag,141,Arlington Memorial Bridge (Arts of War and Arts of Peace),duplicate,no,yes,CRS R43743 / NCPC description,"same sculptures as rows ""The Arts of War"" and ""The Arts of Peace"" – keep one version"
+D Note (no change to numbers),29,First Division Monument,flag,,"modified 2024 (plaques, P.L. 116-283) – original 1924; count once",CRS R43743,Reminder
+D Note (no change to numbers),87,National World War I Memorial,flag,,NCPC row mixes Pershing memorial dates (1981) with the 2021 WWI Memorial description; added row = 2021 memorial,CRS R43743,Reminder
+D Note (no change to numbers),World War I Memorial,World War I Memorial,flag,,"in CRS R43743 (P.L. 113-291 §3091, Area I, Apr 16 2021); incorporates Pershing memorial (id 87)",CRS R43743,Reminder
+E Area override (affects zone_today only),52,Japanese American Patriotism in World War II,zone_today,Area II,Area I,CRS R43743,NCPC KML puts it in Area II; CRS R43743 says Area I; follow CRS
+F Exclude: not currently on display,21,Andrew Jackson Downing Urn,exclude,,not on display,"Smithsonian Gardens, Downing Urn page: ""currently not on display"" (https://gardens.si.edu/gardens/haupt-garden/downing-urn)",Count only memorials currently on display

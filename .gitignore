@@ -1,0 +1,50 @@
+# Allowlist: ignore everything, then add back only what NCPC_pipeline.ipynb uses.
+/*
+
+# Project files
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/NCPC_pipeline.ipynb
+!/NCPC_pipeline.html
+!/00_scrape_ncpc.py
+
+# Inputs read by the notebook
+!/data/
+/data/*
+
+!/data/raw/
+/data/raw/*
+!/data/raw/00_rescrape_*.csv
+!/data/raw/01_ncpc_scrape.csv
+
+!/data/manual/
+/data/manual/*
+!/data/manual/added_rows.csv
+!/data/manual/manual_edits.csv
+
+!/data/gis/
+/data/gis/*
+!/data/gis/MALL.gdb/
+!/data/gis/NCR_Park_Management_Boundaries_20250218.*
+!/data/gis/reserve_area.kml
+!/data/gis/ncpc_reserve_area1.geojson
+
+!/data/reference/
+/data/reference/*
+!/data/reference/National_Mall_factcheck.xlsx
+
+# Files the notebook writes
+!/outputs/
+/outputs/*
+!/outputs/study_area_rebuilt.geojson
+!/outputs/zones_map.png
+!/outputs/cumulative_count.csv
+!/outputs/cumulative_count.png
+!/outputs/memorials_42_rebuilt.csv
+!/outputs/all_rows_rebuilt.csv
+
+# Never commit these, wherever they are
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
