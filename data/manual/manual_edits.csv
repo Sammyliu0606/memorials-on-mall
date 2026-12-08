@@ -35,6 +35,7 @@ B Verify dedication date,199,The Arts of War,verified_dedication,,1951-09-26,mal
 B Verify dedication date,237,Japanese Pagoda,verified_dedication,,1958-04-18,"NPS (gift 1957, dedicated 1958)",NCPC blank or differs from other official sources
 B Verify dedication date,Jefferson Pier Stone,Jefferson Pier Stone,verified_dedication,,1889,NPS (marker reset 1889; original pier 1804),NCPC blank or differs from other official sources
 C Duplicate flag,141,Arlington Memorial Bridge (Arts of War and Arts of Peace),duplicate,no,yes,CRS R43743 / NCPC description,"same sculptures as rows ""The Arts of War"" and ""The Arts of Peace"" – keep one version"
+C Duplicate flag,World War I Memorial,World War I Memorial,duplicate,no,yes,"NCPC id 87 ""National World War I Memorial"": same coordinates; description says ""Opened on April 17, 2021""","Same memorial as NCPC id 87 (the 2021 WWI Memorial in Pershing Park); keep id 87"
 D Note (no change to numbers),29,First Division Monument,flag,,"modified 2024 (plaques, P.L. 116-283) – original 1924; count once",CRS R43743,Reminder
 D Note (no change to numbers),87,National World War I Memorial,flag,,NCPC row mixes Pershing memorial dates (1981) with the 2021 WWI Memorial description; added row = 2021 memorial,CRS R43743,Reminder
 D Note (no change to numbers),World War I Memorial,World War I Memorial,flag,,"in CRS R43743 (P.L. 113-291 §3091, Area I, Apr 16 2021); incorporates Pershing memorial (id 87)",CRS R43743,Reminder

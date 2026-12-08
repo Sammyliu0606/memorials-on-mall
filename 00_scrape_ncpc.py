@@ -49,6 +49,10 @@ def parse(i, html):
         return None  # empty page: NCPC returns a PHP warning for ids that don't exist
     loc = soup.select_one('.location')
     row = {'id': i, 'title': title, 'location': clean(loc.get_text()) if loc else ''}
+    # Themes are a row of separate buttons (one per tag); collect all of them, not just the first
+    buttons = soup.select('.themebutton')
+    if buttons:
+        row['themes'] = '; '.join(clean(b.get_text()) for b in buttons)
 
     # find elements that contain only a label (e.g. <label>Authorized:</label>) and take the content right after them
     label_re = re.compile(r'^(%s)\s*:?\s*$' % '|'.join(map(re.escape, LABELS)))
@@ -127,7 +131,7 @@ def main():
         print('WARNING: most fields are empty; the page layout may have changed. Send data/raw/ncpc_pages/21.html to Claude.')
         sys.exit(1)
 
-    compare(new)
+    compare(pd.read_csv(out))   # compare the saved file, i.e. exactly what the notebook will read
 
 
 def compare(new):
