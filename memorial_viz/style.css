@@ -397,3 +397,7 @@ p{
   .hero-text { position: static; transform: none; width: auto; padding: 20px 20px 0; }
   .hero-hed { font-size: 1.5rem; }
 }
+
+/* Methodology：灰色、字小一點 */
+.methodology { margin-top: 30px; }
+.methodology p { color: #6b6b6b; font-size: .85em; }
