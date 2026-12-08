@@ -44,6 +44,9 @@
 !/outputs/memorials_42_rebuilt.csv
 !/outputs/all_rows_rebuilt.csv
 
+# Scrollytelling viz
+!/memorial_viz/
+
 # Never commit these, wherever they are
 .DS_Store
 __pycache__/

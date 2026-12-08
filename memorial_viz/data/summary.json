@@ -1,0 +1,42 @@
+{
+ "total": 232,
+ "zones": {
+  "Area II": 156,
+  "Reserve": 43,
+  "Area I": 33
+ },
+ "subjects": {
+  "war": 63,
+  "statesmen": 22,
+  "arts_sciences": 19,
+  "society_culture": 19,
+  "international": 22
+ },
+ "subjects_by_zone": {
+  "war": {
+   "Area I": 10,
+   "Area II": 30,
+   "Reserve": 23
+  },
+  "statesmen": {
+   "Area I": 9,
+   "Area II": 6,
+   "Reserve": 7
+  },
+  "arts_sciences": {
+   "Area I": 1,
+   "Area II": 14,
+   "Reserve": 4
+  },
+  "society_culture": {
+   "Area I": 1,
+   "Area II": 15,
+   "Reserve": 3
+  },
+  "international": {
+   "Area I": 2,
+   "Area II": 18,
+   "Reserve": 2
+  }
+ }
+}

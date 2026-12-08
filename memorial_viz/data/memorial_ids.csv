@@ -1,0 +1,233 @@
+﻿id,title,dedicated_year,zone,in_mall
+185,Professor Joseph Henry,1883.0,Reserve,True
+123,Washington Monument,1885.0,Reserve,True
+106,General William T. Sherman,1903.0,Reserve,True
+57,Commodore John Paul Jones,1912.0,Reserve,True
+14,Butt-Millet Memorial Fountain,1913.0,Reserve,True
+41,President Ulysses S. Grant,1922.0,Reserve,True
+68,Lincoln Memorial,1922.0,Reserve,True
+128,Zero Milestone,1923.0,Reserve,True
+29,First Division Monument,1924.0,Reserve,True
+26,John Ericsson,1926.0,Reserve,True
+16,Cuban Friendship Urn,1928.0,Area I,True
+17,District of Columbia World War Memorial,1931.0,Reserve,True
+103,Second Division Memorial,1936.0,Reserve,True
+104,Original Patentees of the District of Columbia Memorial,1936.0,Reserve,True
+54,Thomas Jefferson Memorial,1943.0,Reserve,True
+83,National Grange Marker/Plaque,1950.0,Reserve,True
+198,The Arts of Peace,1951.0,Reserve,True
+199,The Arts of War,1951.0,Reserve,True
+235,Kutz Memorial Bridge Plaque,1954.0,Reserve,True
+28,First Airmail Flight Marker,1958.0,Reserve,True
+53,Japanese Lantern,1958.0,Reserve,True
+237,Japanese Pagoda,1958.0,Reserve,True
+11,Boy Scouts Commemorative Tribute,1964.0,Reserve,True
+99,John Saul Plaque,1965.0,Reserve,True
+196,Spencer Baird,1978.0,Area I,True
+197,St. Dunstan,1980.0,Area I,True
+119,Vietnam Veterans Memorial,1982.0,Reserve,True
+1,Memorial to the 56 Signers of the Declaration of Independence,1984.0,Reserve,True
+114,Three Servicemen of the Vietnam Veterans Memorial,1984.0,Reserve,True
+37,German-American Friendship Garden,1988.0,Reserve,True
+126,Women Who Served in Vietnam,1993.0,Reserve,True
+63,Korean War Veterans Memorial,1995.0,Reserve,True
+95,President Franklin Delano Roosevelt Presidential Memorial,1997.0,Reserve,True
+76,George Mason,2002.0,Area I,True
+49,I Have a Dream Speech Marker/Plaque,2003.0,Reserve,True
+50,In Memory Plaque,2004.0,Reserve,True
+127,World War II Memorial,2004.0,Reserve,True
+62,"Dr. Martin Luther King, Jr. Memorial",2011.0,Reserve,True
+238,Senator Robert J. Dole Plaque (WWII Memorial),2011.0,Reserve,True
+korean_wall,Korean War Veterans Memorial Wall of Remembrance,2022.0,Reserve,True
+dday_prayer,World War II D-Day Prayer,2023.0,Reserve,True
+desert_storm,Desert Shield and Desert Storm Memorial,2026.0,Area I,True
+240,Chesapeake and Ohio Canal Commemorative Obelisk,1850.0,Area II,False
+51,Equestrian Statue of General Andrew Jackson,1853.0,Reserve,False
+232,"Von Steuben, General Frederick (Baron)",1870.0,Area II,False
+101,Lt General Winfield Scott,1873.0,Area II,False
+90,General John Rawlins,1874.0,Area II,False
+102,Lt General Winfield Scott,1874.0,Area II,False
+67,Emancipation Monument,1876.0,Area II,False
+78,Major General James McPherson,1876.0,Area II,False
+42,General Nathanael Greene,1877.0,Area II,False
+113,Major General George Thomas,1879.0,Area II,False
+27,Admiral David G. Farragut,1881.0,Area II,False
+112,Temperance Fountain,1882.0,Area II,False
+122,President George Washington,1885.0,Area II,False
+32,Benjamin Franklin,1889.0,Area I,False
+65,General Marquis de Lafayette,1891.0,Reserve,False
+47,General Winfield Scott Hancock,1896.0,Area I,False
+43,Samuel Gross,1897.0,Area II,False
+44,Samuel Hahnemann,1900.0,Area II,False
+124,Daniel Webster,1900.0,Area II,False
+69,General John Logan,1901.0,Area II,False
+88,General Albert Pike,1901.0,Area II,False
+93,General Comte de Rochambeau,1902.0,Reserve,False
+97,Dr. Benjamin Rush,1904.0,Area II,False
+77,General George McClellan,1907.0,Area II,False
+105,General Philip Sheridan,1908.0,Area II,False
+70,Henry Wadsworth Longfellow,1909.0,Area II,False
+109,Dr Benjamin Stephenson (Grand Army of the Republic Memorial),1909.0,Area II,False
+125,John Witherspoon,1909.0,Area II,False
+64,General Thaddeus Kosciuszko,1910.0,Reserve,False
+89,Count Casimir Pulaski,1910.0,Area I,False
+120,General Baron von Steuben,1910.0,Reserve,False
+211,Pierre Charles L'Enfant Gravesite,1911.0,Area II,False
+15,Columbus Fountain,1912.0,Area II,False
+7,Commodore John Barry,1914.0,Area II,False
+82,National Cemetery Markers at Battleground National Cemetery (4 Monuments),1914.0,Area II,False
+31,Fort Stevens Monument and Marker,1920.0,Area II,False
+22,Dupont Memorial Fountain,1921.0,Area II,False
+218,Tomb of the Unknowns,1921.0,Area II,False
+13,Edmund Burke,1922.0,Area II,False
+18,"Dante Alighieri (""Dante"")",1922.0,Area II,False
+55,Joan of Arc,1922.0,Area II,False
+46,Alexander Hamilton,1923.0,Area I,False
+6,Francis Asbury,1924.0,Area II,False
+85,Nuns of the Battlefield,1924.0,Area II,False
+130,Navy and Merchant Marine Memorial,1924.0,Area I,False
+98,General Jose de San Martin,1925.0,Area II,False
+100,Serenity,1925.0,Area II,False
+79,Major General George Meade,1927.0,Area II,False
+12,President James Buchanan,1930.0,Area II,False
+210,Arlington House (The Robert E. Lee Memorial),1930.0,Area II,False
+115,Women's Titanic Memorial,1931.0,Area II,False
+38,Cardinal James Gibbons,1932.0,Area II,False
+40,Samuel Gompers,1933.0,Area II,False
+84,Francis Griffith Newlands Memorial Fountain,1933.0,Area II,False
+30,Fort Stevens G.A.R. Plaque,1936.0,Area II,False
+59,Jules Jusserand,1936.0,Area II,False
+121,General Artemas Ward,1938.0,Area II,False
+72,Guglielmo Marconi,1941.0,Area II,False
+9,Sir William Blackstone,1943.0,Area II,False
+45,Captain Nathan Hale,1945.0,Area I,False
+110,Oscar Strauss,1947.0,Area I,False
+5,General José Artigas,1950.0,Area II,False
+221,James Forrestal,1950.0,Area II,False
+23,Thomas Edison,1952.0,Area II,False
+80,Andrew Mellon Memorial Fountain,1952.0,Area I,False
+209,Marine Corps War Memorial (Iwo Jima),1954.0,Area I,False
+229,St. Jerome,1954.0,Area II,False
+236,Bex Eagle,1954.0,Area I,False
+19,"Discus Thrower (""Discobolus"")",1956.0,Area II,False
+92,Sarah Rittenhouse (Armillary Sphere),1956.0,Area II,False
+10,General Simon Bolivar,1959.0,Area II,False
+212,John F. Kennedy Gravesite,1963.0,Area II,False
+107,Taras Shevchenko,1964.0,Area II,False
+60,The John F. Kennedy Center for Performing Arts,1965.0,Area I,False
+94,President Franklin Delano Roosevelt (desk),1965.0,Area I,False
+216,Spanish War Veterans Memorial (The Hiker),1965.0,Area I,False
+25,Robert Emmet,1966.0,Area II,False
+225,"Churchill, Winston",1966.0,Area II,False
+96,President Theodore Roosevelt,1967.0,Area I,False
+223,Australian Seal,1969.0,Area II,False
+58,Benito Pablo Juárez,1970.0,Area II,False
+215,Seabees Monument,1972.0,Area I,False
+8,Mary McLeod Bethune,1974.0,Area II,False
+56,President Lyndon Baines Johnson Memorial Grove on the Potomac,1974.0,Area I,False
+3,American Legion Freedom Bell,1977.0,Area II,False
+20,Justice William Douglas,1977.0,Area II,False
+214,101st Army Airborne Division Monument,1977.0,Area II,False
+81,Peter Muhlenberg,1980.0,Area II,False
+87,National World War I Memorial,1981.0,Area I,False
+71,Maine Lobstermen,1983.0,Area II,False
+74,Chief Justice John Marshall (and Chess Players Statues),1985.0,Area I,False
+117,United States Navy Memorial (Lone Sailor),1987.0,Area II,False
+39,Khalil Gibran,1991.0,Area II,False
+66,Law Enforcement Officers Memorial,1991.0,Area II,False
+137,American Armored Force,1991.0,Area II,False
+231,"""The Spirit of Haida Gwaii""",1991.0,Area II,False
+233,"Zapata, Emiliano",1992.0,Area II,False
+61,Francis Scott Key,1993.0,Area II,False
+228,"Levsky, Vassil",1996.0,Area II,False
+213,Women In Military Service for America Memorial,1997.0,Area II,False
+2,"African American Civil War Memorial (""The Spirit of Freedom"")",1998.0,Area II,False
+35,Mahatma Gandhi,2000.0,Area II,False
+52,Japanese American Patriotism in World War II,2000.0,Area II,False
+217,Fourth Infantry Division,2001.0,Area II,False
+75,Tomáš Masaryk,2002.0,Area II,False
+226,Colonel Michael Kovats De Fabricy,2003.0,Area II,False
+222,"Ataturk, Mustafa Kemal",2004.0,Area II,False
+227,Crown Princess Martha of Norway,2005.0,Area II,False
+219,Air Force Memorial,2006.0,Area II,False
+230,"""The Golden Warrior Prince""",2006.0,Area II,False
+34,Bernardo de Galvez,2007.0,Area II,False
+118,Victims of Communism,2007.0,Area II,False
+220,The Pentagon Memorial,2008.0,Area II,False
+4,American Veterans Disabled for Life,2014.0,Area II,False
+116,Memorial to Victims of Ukrainian Famine-Genocide,2015.0,Area II,False
+24,Dwight D. Eisenhower Memorial,2020.0,Area I,False
+33,Albert Gallatin,,Area I,False
+48,Col John Hoff (The Penguin Fountain),,Area II,False
+91,Major Walter Reed Memorial,,Area II,False
+108,John Philip Sousa,,Area II,False
+131,Adams Memorial (planned),,Area II,False
+132,Admiral Richard Evelyn Byrd,,Area II,False
+133,Albert Einstein,,Area II,False
+134,Alexander Pushkin,,Area II,False
+135,Alexander Robey Shepherd,,Area I,False
+136,America and War and Peace,,Area I,False
+138,American Legion Soldier,,Area II,False
+139,Andrei Sakharov,,Area II,False
+140,Argonne Cross,,Area II,False
+142,Arsenal Memorial,,Area II,False
+144,Bernard Baruch Bench of Inspiration,,Reserve,False
+145,Bishop John Carroll,,Area II,False
+146,Canadian Cross of Sacrifice Memorial,,Area II,False
+147,Chaplains Hill Monument,,Area II,False
+148,Coast Guard Memorial,,Area II,False
+150,Confederate Soldiers Memorial,,Area II,False
+151,Cordell Hull,,Area II,False
+152,Don Quixote,,Area I,False
+153,Edward Miner Gallaudet,,Area II,False
+154,Eleuthere du Pont (Garth Fountain),,Area II,False
+155,Father Godfrey Schilling,,Area II,False
+156,Field Marshal Sir John Dill,,Area II,False
+157,Founders of the DAR,,Area II,False
+158,George Washington (statue),,Area II,False
+159,George Washington (statue),,Area II,False
+160,George Washington (bust),,Area II,False
+161,Giuseppe Verdi,,Area II,False
+162,Guglielmo Marconi (Casa Italia),,Area II,False
+163,Guns into Plowshares,,Area II,False
+164,Here I Stand: The Spirit of Paul Robeson,,Area II,False
+165,Iranian Rescue Mission (Operation Eagle Claw),,Area II,False
+167,Jane A. Delano and the Nurses of World War I Who Died in Service-1933,,Area II,False
+168,John Philip Sousa,,Area II,False
+169,John Wesley,,Area II,False
+170,Jose Cecilio del Valle,,Area II,False
+171,Joseph Darlington Fountain,,Area II,False
+172,Korean War Contemplative Bench,,Area II,False
+173,Louise J.M. Daguerre,,Area II,False
+174,Major General Philip Kearny,,Area II,False
+175,Man Helping Man,,Area II,False
+176,Martin Luther,,Area II,False
+177,Michelangelo Buonarotti,,Area II,False
+178,Military Nurses Memorial,,Area II,False
+179,Motherland,,Area II,False
+180,Netherlands Carillon,,Area I,False
+181,Peter Paul Rubens,,Area I,False
+182,Pope John Paul II,,Area II,False
+183,President Abraham Lincoln Statue,,Area II,False
+184,President William Howard Taft,,Area II,False
+186,Queen Isabella I,,Area II,False
+187,Red Cross Men & Women Killed in Service,,Area II,False
+188,Rough Riders,,Area II,False
+189,Ruben Dario,,Area II,False
+190,Saint Francis and the Turtle Doves,,Area II,False
+191,Saint Michael,,Area II,False
+192,Senator James McMillan Fountain,,Area II,False
+193,Space Shuttle Challenger,,Area II,False
+194,Spanish-American War Memorial,,Area II,False
+195,Spanish-American War Nurses,,Area II,False
+200,The Chess Players,,Area I,False
+201,The Prophet Daniel,,Area II,False
+202,The Torch of Freedom,,Area II,False
+203,Thomas Hopkins Gallaudet,,Area II,False
+204,Trylon of Freedom,,Area II,False
+205,USS Serpens Monument,,Area II,False
+206,Vaquero,,Area II,False
+207,Victims of Pan Am Flight 103 Memorial Cairn,,Area II,False
+208,"Victims of the Holocaust ""Loss and Regeneration""",,Area I,False
+224,"Belgrano, General Manuel",,Area II,False
+239,Liberty Bell,,Area I,False

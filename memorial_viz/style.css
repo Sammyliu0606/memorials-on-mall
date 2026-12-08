@@ -1,0 +1,399 @@
+* { box-sizing: border-box; }
+/* STRUCTURAL ELEMENTS */
+html {
+  scroll-behavior: smooth;
+}
+
+BODY {
+  font-family: 'Source Serif Pro', serif;
+  font-size:1em;
+}
+
+.container {
+  text-align:center;
+  max-width:800px;
+  margin:0 auto;
+  padding-bottom:120px;
+}
+
+.bg-dark {
+  background-color: #000 !important;
+}
+
+.hero-container {
+  position: relative;
+  text-align: center;
+  color: white;
+}
+
+.toc-container {
+  position: relative;
+  text-align: center;
+  color: white;
+  width:200px;
+  margin:10px;
+  padding:0px;
+}
+
+.toc-text{
+  position: absolute;
+  top: 85%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-family: 'Poppins', sans-serif;
+  font-size:.85em;
+  color:#000;
+  width:100%;
+  min-height:50px;
+  opacity:.7;
+  background-color: #fff;
+  padding:5px;
+}
+
+.embed-container {
+  width:100%;
+  padding: 25px;
+}
+
+.navbar {
+  font-family: 'Poppins', sans-serif;
+}
+
+.footer {
+  background: #000;
+  height:100px;
+  min-height: 100px;
+  padding-top:25px;
+  margin-top:100px;
+}
+
+
+/* Nav Bar styles */
+
+#nav-logo {
+  width:100%;
+  max-width:1000px;
+  margin:0 auto;
+}
+
+#logo {
+  width:250px;
+}
+
+
+/* LINK STYLES */
+
+a:link {
+  color:#991b1e;
+    text-decoration:none;
+}
+
+a:hover {
+  color:#999999;
+  text-decoration:underline;
+}
+
+a:visited {
+  color:#991b1e;
+  text-decoration:none;
+}
+
+a:active {
+  color:#991b1e;
+  text-decoration:none;
+}
+
+a:link.toc-link {color:#000;}
+
+a:visited.toc-link {color:#000;}
+
+
+
+/* IMAGES */
+
+.hero-image{
+    width:100%;
+}
+
+.stack-image {
+  width:100%;
+  max-width:900px;
+  margin:0 auto;
+  padding-top:30px;
+}
+
+.toc-image {
+  width:200px;
+}
+
+
+/* TYPOGRAPHY */
+
+.hero-text{
+  position: absolute;
+  top: 70%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-transform: uppercase;
+  font-weight:bold;
+  font-family: 'Poppins', sans-serif;
+  font-size:2.25em;
+  line-height:1.25;
+  width:80%;
+  max-width:900px;
+}
+
+.hero-byline {
+  font-size:.45em;
+  font-weight:normal;
+  margin-top:1.25em;
+}
+
+.hed {
+  font-size:3em;
+  font-family: 'Poppins', sans-serif;
+}
+
+p{
+  text-align:left;
+  line-height:180%;
+  font-family: 'Poppins', sans-serif;
+  font-size:1em;
+}
+
+.byline {
+  font-size:1em;
+  text-transform:uppercase;
+  margin-top:-10px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.intro-text {
+  font-family: 'Poppins', sans-serif;
+  font-size:1em;
+  max-width:800px;
+  margin:0 auto 1rem;
+  padding-top:25px;
+  padding-bottom:0;   /* 跟其他段落同樣的段距 */
+}
+
+.chapter-head {
+  font-size:2em;
+  font-family: 'Poppins', sans-serif;
+  padding-top:20px;
+}
+
+.small-head {
+  font-size:1.5em;
+  font-family: 'Poppins', sans-serif;
+}
+
+.caption {
+  width:100%;
+  max-width:900px;
+  margin:0 auto;
+  padding-bottom:30px;
+  font-family: 'Poppins', sans-serif;
+  font-size:.8em;
+  line-height:160%;
+  color:#999;
+}
+
+.footer p {
+  font-family: 'Poppins', sans-serif;
+  color: #fff
+}
+
+.quote {
+  font-family: 'Poppins', sans-serif;
+  font-size:2em;
+  text-align: left;
+  padding: 15px 0 15px 0;
+}
+
+.quote-mark {
+  color:#991b1e;
+}
+
+.quote-attribution {
+  font-family: 'Poppins', sans-serif;
+  font-size:.5em;
+  text-align:center;
+  color:#991b1e;
+}
+
+.dropcap {
+  color: #991b1e;
+  float: left;
+  font-family: 'Poppins', sans-serif;
+  font-size: 4em;
+  line-height: 60px;
+  padding-top: 4px;
+  padding-right: 8px;
+  padding-left: 3px;
+  font-weight: 700;
+}
+
+.btn {
+  font-family: 'Poppins', sans-serif;
+}
+
+
+/* RESPONSIVE */
+
+@media(max-width:550px) {
+  p {
+    padding-left:20px;
+    padding-right:10px;
+  }
+
+  .hero-text{
+    font-size:1.4em;
+    top:50%;
+  }
+
+  .intro-text {
+    font-size:1em;
+  }
+
+  .chapter-head {
+    font-size:1.25em;
+  }
+
+  .hed {
+    font-size:2em;
+  }
+
+  .quote {
+    font-size:1em;
+  }
+
+}
+
+
+
+/* Twitter and Facebook icon styles =========== */
+
+.icon-twitter, .icon-facebook {
+  margin-right:10px;
+  font-size:.8em;
+  color:#991b1e;
+  cursor: pointer;
+
+}
+
+.icon-twitter:hover, .icon-facebook:hover {
+  color:#cdcdcd;
+
+}
+
+
+@font-face {
+  font-family: 'icons';
+  src:url('../icons/icons.eot?fylnot');
+  src:url('../icons/icons.eot?#iefixfylnot') format('embedded-opentype'),
+    url('../icons/icons.woff?fylnot') format('woff'),
+    url('../icons/icons.ttf?fylnot') format('truetype'),
+    url('../icons/icons.svg?fylnot#icons') format('svg');
+  font-weight: normal;
+  font-style: normal;
+}
+
+[class^="icon-"], [class*=" icon-"] {
+  font-family: 'icons';
+  speak: none;
+  font-style: normal;
+  font-weight: normal;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+
+  /* Better Font Rendering =========== */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+
+.icon-twitter:before {
+  content: "\e621";
+}
+.icon-facebook:before {
+  content: "\e620";
+}
+
+/* scrollytelling 只影響 #scrolly 裡面，不改 CNS 範本（Bootstrap、css/style.css）的其他部分 */
+#scrolly, #scrolly * { box-sizing: border-box; }
+#scrolly { font-family: Arial, Helvetica, sans-serif; color: #1a1a1a; background: #fff; }
+
+#scrolly { position: relative; }
+.sticky { position: sticky; top: 0; height: 100vh; width: 100%; overflow: hidden; }
+#map, #fallback { position: absolute; inset: 0; width: 100%; height: calc(100% - var(--chart-h)); }
+#fallback { object-fit: cover; }
+:root { --chart-h: 170px; }
+
+/* 底部圖表 */
+#chart { position: absolute; left: 0; right: 0; bottom: 0; height: var(--chart-h);
+  background: #fff; border-top: 1px solid #e5e5e5; padding: 8px 24px 4px; }
+#chart svg { display: block; width: 100%; height: 100%; overflow: visible; }
+#chart text { font-family: Arial, Helvetica, sans-serif; font-size: 12px; fill: #6b6b6b; }
+#chart .title { fill: #1a1a1a; font-weight: bold; }
+#chart .value { fill: #1a1a1a; }
+#chart .domain, #chart .tick line { stroke: #d0d0d0; }
+#chart .grid line { stroke: #eeeeee; }
+
+/* 文字卡：桌機放右側 */
+#steps { position: relative; margin-top: -100vh; padding-bottom: 50vh; pointer-events: none; }
+/* 每一步是一個高的透明區塊（讓捲動判定穩定），文字卡在裡面 */
+.step { min-height: 85vh; display: flex; align-items: flex-start; justify-content: flex-end; padding: 0 4vw; }
+.step:first-child { margin-top: 58vh; }   /* 第一張卡片放低一點，不蓋住 Joseph Henry 雕像 */
+.ms-card { width: min(380px, 90vw); pointer-events: auto;
+  background: rgba(255,255,255,0.96); border: 1px solid #e3e3e3; border-radius: 4px;
+  padding: 18px 20px; font-family: 'Poppins', sans-serif; font-size: 16px; line-height: 180%; opacity: 0.35; transition: opacity .3s; }
+.step.is-active .ms-card { opacity: 1; }
+
+/* 地圖上的文字標籤與「尚未揭幕」位置（HTML，所以能用 Arial） */
+.mmarker { display: flex; align-items: center; pointer-events: none; }
+.mlabel { font-family: Arial, Helvetica, sans-serif; font-size: 13px; color: #e2662a; white-space: nowrap;
+  margin-left: 10px; text-shadow: 0 0 3px #fff, 0 0 3px #fff, 0 0 3px #fff; }
+.mmarker.site .mlabel { margin-left: 5px; font-style: italic; }
+.hollow { width: 9px; height: 9px; border: 1.5px dashed #e2662a; background: rgba(255,255,255,.8); }
+
+#legend { position: absolute; left: 16px; top: 16px; background: rgba(255,255,255,.92);
+  padding: 8px 10px; font-size: 12px; border-radius: 4px; line-height: 1.6; }
+#legend:empty { display: none; }
+#legend .sw { display: inline-block; width: 10px; height: 10px; margin-right: 6px; vertical-align: -1px; box-sizing: border-box; }
+#legend .note { color: #6b6b6b; font-size: 11px; }
+
+#tooltip { position: absolute; z-index: 5; pointer-events: none; background: #fff; border: 1px solid #d0d0d0;
+  border-radius: 4px; padding: 6px 8px; font-size: 13px; box-shadow: 0 1px 4px rgba(0,0,0,.12); max-width: 240px; }
+#tooltip b { display: block; }
+#debug { position: absolute; right: 8px; top: 8px; z-index: 9; background: #111; color: #0f0;
+  font: 12px monospace; padding: 6px 8px; white-space: pre; }
+
+/* 手機：圖表在下方，文字卡置中滑過 */
+@media (max-width: 700px) {
+  :root { --chart-h: 130px; }
+  #chart { padding: 6px 12px 2px; }
+  .step { justify-content: center; padding: 0; }
+  .ms-card { font-size: 1em; }
+  #legend { left: 8px; top: 8px; }
+}
+
+
+/* ===== 頁首：標題疊在封面圖左邊的白色區，黑字、靠左 ===== */
+.hero-text {
+  top: 50%; left: 4%; transform: translateY(-50%);
+  width: 52%; max-width: none;
+  text-align: left; text-transform: none; color: #000;
+}
+.hero-hed {
+  font-family: 'Poppins', sans-serif; font-weight: 700;
+  font-size: clamp(1.4rem, 2.6vw, 2.75rem); line-height: 1.2; margin: 0;
+}
+.hero-byline { font-size: clamp(.8rem, 1vw, 1rem); color: #333; }
+
+/* 窄螢幕：標題移到圖片下方，不壓在地圖上 */
+@media (max-width: 900px) {
+  .hero-text { position: static; transform: none; width: auto; padding: 20px 20px 0; }
+  .hero-hed { font-size: 1.5rem; }
+}
