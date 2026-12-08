@@ -52,6 +52,12 @@ window.CONFIG = {
     arts_sciences: 'Arts and sciences',
     society_culture: 'Society and culture',
   },
+  // 每個主題包含哪些 NCPC 標籤（顯示在長條圖下方的註解）
+  SUBJECT_THEMES: {
+    war: 'Military, Civil War, World War I, World War II, War of 1812, Spanish-American War, American Revolution and Military Leaders',
+    statesmen: 'Statesmanship and American Presidents',
+    international: 'The World and Foreign Gifts',
+  },
   ZONE_LABELS: { 'Reserve': 'Reserve', 'Area I': 'Area I', 'Area II': 'Area II (rest of the city)' },
 
   // 時間軸「跑」的速度：每一年幾毫秒（上下限見 main.js）

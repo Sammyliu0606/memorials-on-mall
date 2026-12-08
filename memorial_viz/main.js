@@ -349,15 +349,36 @@
   }
 
   // 橫式長條圖。rows: {key,label,groups:[{v,color,text,show}]}
+  // 把長註解依寬度斷成多行
+  function wrapLines(g, text, maxW) {
+    const t = g.append('text'), lines = []; let cur = '';
+    text.split(' ').forEach(word => {
+      const test = cur ? cur + ' ' + word : word;
+      t.text(test);
+      if (t.node().getComputedTextLength() > maxW && cur) { lines.push(cur); cur = word; } else cur = test;
+    });
+    if (cur) lines.push(cur);
+    t.remove(); return lines;
+  }
+
+  // 主題註解：列出目前已出現的主題各包含哪些 NCPC 標籤
+  function subjectNote(keys) {
+    if (isMobile()) return "Subjects are based on NCPC's themes. A memorial can relate to more than one subject.";
+    const T = C.SUBJECT_THEMES || {};
+    const defs = keys.filter(k => T[k]).map(k => `${C.SUBJECT_LABELS[k]} includes ${T[k]}.`);
+    return ["Based on NCPC's themes.", ...defs, 'A memorial can relate to more than one subject.'].join(' ');
+  }
+
   function hbars(g, W, H, rows, title, note) {
-    const m = { t: 22, r: isMobile() ? 96 : 110, b: note ? 16 : 4, l: isMobile() ? 130 : 170 };
+    const noteLines = note ? wrapLines(g, note, W - 24) : [];
+    const m = { t: 22, r: isMobile() ? 96 : 110, b: noteLines.length ? 4 + 14 * noteLines.length : 4, l: isMobile() ? 130 : 170 };
     const w = Math.max(W - m.l - m.r, 50), h = H - m.t - m.b;
     const yS = d3.scaleBand(rows.map(r => r.key), [0, h]).padding(0.2);
     const max = d3.max(rows, r => d3.max(r.groups, q => q.max ?? q.v));
     const x = d3.scaleLinear([0, max], [0, w]);
     const p = g.attr('transform', `translate(${m.l},${m.t})`);
     p.append('text').attr('class', 'title').attr('x', -m.l + 24).attr('y', -8).text(title);
-    if (note) p.append('text').attr('x', -m.l + 24).attr('y', h + 13).text(note);
+    noteLines.forEach((line, i) => p.append('text').attr('x', -m.l + 24).attr('y', h + 13 + 14 * i).text(line));
     rows.forEach(r => {
       const n = r.groups.length, gap = 2, bh = Math.min((yS.bandwidth() - gap * (n - 1)) / n, 16);
       const y0 = yS(r.key) + (yS.bandwidth() - (bh * n + gap * (n - 1))) / 2;
@@ -393,7 +414,7 @@
       return { key: k, label: C.SUBJECT_LABELS[k], groups: [{ v, show: seen.has(k),
         color: now.includes(k) ? C.COLORS.subject[k] : C.COLORS.inactive,
         text: `${v} (${Math.round(v / feats.length * 100)}%)`, tip: `${v} of ${feats.length} memorials` }] };
-    }), 'Memorials across Washington related to each subject', 'A memorial can relate to more than one subject.');
+    }), 'Memorials across Washington related to each subject', subjectNote(SUBJ.filter(k => seen.has(k))));
   }
 
   function shareBars(g, W, H, s) {
@@ -405,7 +426,7 @@
         return { v: c / all.length, max: 0.6, color: C.COLORS.subject[k],
           text: `${Math.round(c / all.length * 100)}%`, tip: `${C.SUBJECT_LABELS[k]}: ${c} of ${all.length}` };
       }) };
-    }), 'Share of memorials related to ' + cats.map(k => C.SUBJECT_LABELS[k].toLowerCase()).join(' / ') + ', by zone');
+    }), 'Share of memorials related to ' + cats.map(k => C.SUBJECT_LABELS[k].toLowerCase()).join(' / ') + ', by zone', subjectNote(cats));
   }
 
   // ---------- 捲動 ----------
