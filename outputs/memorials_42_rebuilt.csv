@@ -1,40 +1,40 @@
 ﻿id,title,location,lat,lon,source,dedicated,verified_dedication,verified_source,dedicated_year,zone,nn_m,nn_name
 185.0,Professor Joseph Henry,"Smithsonian Castle, 1000 Jefferson Dr SW",38.889145,-77.025993,NCPC,,1883-04-19,Smithsonian Institution Archives,1883.0,Reserve,59.369768720745455,St. Dunstan
 123.0,Washington Monument,Washington Monument Grounds,38.88943655298828,-77.03524979596374,NCPC,1885,,,1885.0,Reserve,291.8471082925838,German-American Friendship Garden
-106.0,General William T. Sherman,Sherman Square,38.8959828236753,-77.0343034491184,NCPC,1903,,,1903.0,Reserve,115.57238358250196,John Saul Plaque
+106.0,General William T. Sherman,Sherman Square,38.8959828236753,-77.0343034491184,NCPC,1903,,,1903.0,Reserve,115.5723835824819,John Saul Plaque
 57.0,Commodore John Paul Jones,West Potomac Park (Tidal Basin),38.88824355003154,-77.03951069362444,NCPC,1912,,,1912.0,Reserve,137.51394161052582,Senator Robert J. Dole Plaque (WWII Memorial)
-14.0,Butt-Millet Memorial Fountain,The Ellipse,38.89527343407488,-77.03744901568447,NCPC,1913,,,1913.0,Reserve,79.4997113310289,Zero Milestone
-41.0,President Ulysses S. Grant,Union Square,38.88977545159859,-77.01292773586415,NCPC,1922,,,1922.0,Reserve,435.64057102896334,National Grange Marker/Plaque
-68.0,Lincoln Memorial,West Potomac Park,38.88923756015579,-77.04983642654797,NCPC,1922,,,1922.0,Reserve,7.78559613753835,I Have a Dream Speech Marker/Plaque
-128.0,Zero Milestone,Ellipse Grounds (South of White House),38.89511410008253,-77.03655555821487,NCPC,1923,,,1923.0,Reserve,79.4997113310289,Butt-Millet Memorial Fountain
+14.0,Butt-Millet Memorial Fountain,The Ellipse,38.89527343407488,-77.03744901568447,NCPC,1913,,,1913.0,Reserve,79.4997113310354,Zero Milestone
+68.0,Lincoln Memorial,West Potomac Park,38.88923756015579,-77.04983642654797,NCPC,1922,,,1922.0,Reserve,7.785596137519922,I Have a Dream Speech Marker/Plaque
+41.0,President Ulysses S. Grant,Union Square,38.88977545159859,-77.01292773586415,NCPC,1922,,,1922.0,Reserve,435.6405710289586,National Grange Marker/Plaque
+128.0,Zero Milestone,Ellipse Grounds (South of White House),38.89511410008253,-77.03655555821487,NCPC,1923,,,1923.0,Reserve,79.4997113310354,Butt-Millet Memorial Fountain
 29.0,First Division Monument,Presidents Park,38.896156,-77.038686,NCPC,1924,,,1924.0,Reserve,145.3042395933663,Butt-Millet Memorial Fountain
 26.0,John Ericsson,West Potomac Park,38.886643136603205,-77.05018940016058,NCPC,1926,,,1926.0,Reserve,253.53655778348323,Korean War Veterans Memorial
-16.0,Cuban Friendship Urn,East Potomac Park @ 14th St Bridges,38.878549,-77.038253,NCPC,1928,,,1928.0,Area I,175.2027531774835,George Mason
+16.0,Cuban Friendship Urn,East Potomac Park @ 14th St Bridges,38.878549,-77.038253,NCPC,1928,,,1928.0,Area I,175.20275317630976,George Mason
 17.0,District of Columbia World War Memorial,West Potomac Park,38.887584247281225,-77.04347857889526,NCPC,1931,,,1931.0,Reserve,166.50503114039304,"Dr. Martin Luther King, Jr. Memorial"
-103.0,Second Division Memorial,"President's Park, btwn 17th St & Constitution Ave, NW",38.89257779090507,-77.03797640155476,NCPC,1936,,,1936.0,Reserve,146.9511139203282,German-American Friendship Garden
 104.0,Original Patentees of the District of Columbia Memorial,"15th St btwn E & Constitution Ave, NW",38.89385895583231,-77.03383629667816,NCPC,1936,,,1936.0,Reserve,35.360949200909786,Boy Scouts Commemorative Tribute
+103.0,Second Division Memorial,"President's Park, btwn 17th St & Constitution Ave, NW",38.89257779090507,-77.03797640155476,NCPC,1936,,,1936.0,Reserve,146.9511139203282,German-American Friendship Garden
 54.0,Thomas Jefferson Memorial,West Potomac Park,38.88131791453189,-77.0365409268056,NCPC,1943,,,1943.0,Reserve,296.99302899240973,George Mason
-83.0,National Grange Marker/Plaque,"National Mall, 4th St & Madison Dr, NW",38.89040632880187,-77.01788387787225,NCPC,1950,,,1950.0,Reserve,435.64057102896334,President Ulysses S. Grant
-198.0,The Arts of Peace,West Potomac Park,38.889874,-77.052002,NCPC,,1951-09-26,mallhistory.org (dedicated with Arts of War),1951.0,Reserve,139.58162076606985,The Arts of War
-199.0,The Arts of War,West Potomac Park,38.888618,-77.051926,NCPC,,1951-09-26,mallhistory.org (dedicated with Arts of Peace),1951.0,Reserve,139.58162076606985,The Arts of Peace
-235.0,Kutz Memorial Bridge Plaque,Crosses Tidal Basin at Independence Avenue,38.886941,-77.039378,NCPC,1954,,,1954.0,Reserve,140.67630697447967,Japanese Lantern
-53.0,Japanese Lantern,West Potomac Park,38.886706695813444,-77.04097148927188,NCPC,1958,,,1958.0,Reserve,140.67630697447967,Kutz Memorial Bridge Plaque
+83.0,National Grange Marker/Plaque,"National Mall, 4th St & Madison Dr, NW",38.89040632880187,-77.01788387787225,NCPC,1950,,,1950.0,Reserve,435.6405710289586,President Ulysses S. Grant
+198.0,The Arts of Peace,West Potomac Park,38.889874,-77.052002,NCPC,,1951-09-26,mallhistory.org (dedicated with Arts of War),1951.0,Reserve,139.5816207674653,The Arts of War
+199.0,The Arts of War,West Potomac Park,38.888618,-77.051926,NCPC,,1951-09-26,mallhistory.org (dedicated with Arts of Peace),1951.0,Reserve,139.5816207674653,The Arts of Peace
+235.0,Kutz Memorial Bridge Plaque,Crosses Tidal Basin at Independence Avenue,38.886941,-77.039378,NCPC,1954,,,1954.0,Reserve,140.67630697448502,Japanese Lantern
+53.0,Japanese Lantern,West Potomac Park,38.88670669581344,-77.04097148927188,NCPC,1958,,,1958.0,Reserve,140.67630697448502,Kutz Memorial Bridge Plaque
 237.0,Japanese Pagoda,West Potomac Park,38.882611,-77.041296,NCPC,,1958-04-18,"NPS (gift 1957, dedicated 1958)",1958.0,Reserve,66.2252326130245,President Franklin Delano Roosevelt Presidential Memorial
 28.0,First Airmail Flight Marker,East Potomac Park,38.881416,-77.043442,NCPC,1958,,,1958.0,Reserve,228.62041477700708,Japanese Pagoda
 11.0,Boy Scouts Commemorative Tribute,The Ellipse,38.89393583398623,-77.03423186066118,NCPC,1964,,,1964.0,Reserve,35.360949200909786,Original Patentees of the District of Columbia Memorial
-99.0,John Saul Plaque,"Ellipse, E St & Executive Ave, NW",38.89526537552166,-77.03526887577569,NCPC,1965,,,1965.0,Reserve,112.87547493792579,Zero Milestone
-196.0,Spencer Baird,"Smithsonian Castle, 1000 Jefferson Dr SW",38.888176,-77.025375,NCPC,,1978-05-04,Smithsonian Institution Archives (unveiled; sculptor Leonard Baskin),1978.0,Area I,74.63835846499136,St. Dunstan
+99.0,John Saul Plaque,"Ellipse, E St & Executive Ave, NW",38.89526537552166,-77.03526887577569,NCPC,1965,,,1965.0,Reserve,112.87547493793011,Zero Milestone
+196.0,Spencer Baird,"Smithsonian Castle, 1000 Jefferson Dr SW",38.888176,-77.025375,NCPC,,1978-05-04,Smithsonian Institution Archives (unveiled; sculptor Leonard Baskin),1978.0,Area I,74.63835846589545,St. Dunstan
 197.0,St. Dunstan,"Smithsonian Castle, 1000 Jefferson Dr SW",38.888611,-77.026031,NCPC,,1980,Smithsonian Institution Archives (donated by Westminster Abbey),1980.0,Area I,59.369768720745455,Professor Joseph Henry
-119.0,Vietnam Veterans Memorial,Constitution Gardens,38.891233245739585,-77.04769636141312,NCPC,1984,1982,"NPS: ""Authorized by Congress in 1980 and dedicated in 1982"" (https://www.nps.gov/places/000/vietnam-veterans-memorial.htm)",1982.0,Reserve,22.220331216910942,In Memory Plaque
-114.0,Three Servicemen of the Vietnam Veterans Memorial,Adjacent to the Lincoln Memorial.,38.890526,-77.048141,NCPC,1984,1984,NPS,1984.0,Reserve,65.25568326847814,In Memory Plaque
-1.0,Memorial to the 56 Signers of the Declaration of Independence,Constitution Gardens,38.89105087287302,-77.04285500524672,NCPC,1984,,,1984.0,Reserve,177.4278241032363,World War II D-Day Prayer
+119.0,Vietnam Veterans Memorial,Constitution Gardens,38.89123324573959,-77.04769636141312,NCPC,1984,1982,"NPS: ""Authorized by Congress in 1980 and dedicated in 1982"" (https://www.nps.gov/places/000/vietnam-veterans-memorial.htm)",1982.0,Reserve,22.220331216884954,In Memory Plaque
+1.0,Memorial to the 56 Signers of the Declaration of Independence,Constitution Gardens,38.89105087287302,-77.04285500524672,NCPC,1984,,,1984.0,Reserve,177.4278241032501,World War II D-Day Prayer
+114.0,Three Servicemen of the Vietnam Veterans Memorial,Adjacent to the Lincoln Memorial.,38.890526,-77.048141,NCPC,1984,1984,NPS,1984.0,Reserve,65.25568326978605,In Memory Plaque
 37.0,German-American Friendship Garden,"Washington Monument Grounds, Consitution Ave btwn 17th & 15th Sts NW",38.89186039043522,-77.03655281039315,NCPC,,1988-11-15,NPS (dedicated by Reagan and Kohl; rededicated 2022),1988.0,Reserve,146.9511139203282,Second Division Memorial
-126.0,Women Who Served in Vietnam,West Potomac Park,38.890539327856466,-77.04698088402186,NCPC,1993,1993-11-11,CRS R43743,1993.0,Reserve,92.00157764606986,In Memory Plaque
+126.0,Women Who Served in Vietnam,West Potomac Park,38.89053932785647,-77.04698088402186,NCPC,1993,1993-11-11,CRS R43743,1993.0,Reserve,92.00157764520095,In Memory Plaque
 63.0,Korean War Veterans Memorial,West Potomac Park,38.88776405717616,-77.04764325482232,NCPC,1995,1995-07-27,CRS R43743,1995.0,Reserve,36.00088393525462,Korean War Veterans Memorial Wall of Remembrance
 95.0,President Franklin Delano Roosevelt Presidential Memorial,West Potomac Park,38.88312223121901,-77.04168941252792,NCPC,1997,,,1997.0,Reserve,66.2252326130245,Japanese Pagoda
-76.0,George Mason,Tidal Basin @ 14th St Bridge (Fountain 4),38.87984761382835,-77.03940057745334,NCPC,2002,2002-04-09,"NPS (CRS lists 2000, likely an error)",2002.0,Area I,175.2027531774835,Cuban Friendship Urn
-49.0,I Have a Dream Speech Marker/Plaque,Lincoln Memorial Steps,38.889282,-77.049767,NCPC,2003,2003-08-22,CRS R43743,2003.0,Reserve,7.78559613753835,Lincoln Memorial
-50.0,In Memory Plaque,Vietnam Veterans Memorial Grounds,38.89105448438724,-77.0478116072915,NCPC,2004,2004-11-10,CRS R43743,2004.0,Reserve,22.220331216910942,Vietnam Veterans Memorial
+76.0,George Mason,Tidal Basin @ 14th St Bridge (Fountain 4),38.87984761382835,-77.03940057745334,NCPC,2002,2002-04-09,"NPS (CRS lists 2000, likely an error)",2002.0,Area I,175.20275317630976,Cuban Friendship Urn
+49.0,I Have a Dream Speech Marker/Plaque,Lincoln Memorial Steps,38.889282,-77.049767,NCPC,2003,2003-08-22,CRS R43743,2003.0,Reserve,7.785596137519922,Lincoln Memorial
+50.0,In Memory Plaque,Vietnam Veterans Memorial Grounds,38.89105448438724,-77.0478116072915,NCPC,2004,2004-11-10,CRS R43743,2004.0,Reserve,22.220331216884954,Vietnam Veterans Memorial
 127.0,World War II Memorial,"West Potomac Park, 17th St btwn Constitution Ave & Independence Ave, SW",38.889361,-77.041344,NCPC,2004,2004-05-29,CRS R43743,2004.0,Reserve,88.19869301685635,Senator Robert J. Dole Plaque (WWII Memorial)
 62.0,"Dr. Martin Luther King, Jr. Memorial",West Potomac Park (Tidal Basin),38.886189,-77.044183,NCPC,2011,2011-10-16,CRS R43743,2011.0,Reserve,166.50503114039304,District of Columbia World War Memorial
 238.0,Senator Robert J. Dole Plaque (WWII Memorial),At the WWII Memorial,38.889304,-77.04033,NCPC,2011,2011-04-12,CRS R43743,2011.0,Reserve,88.19869301685635,World War II Memorial
